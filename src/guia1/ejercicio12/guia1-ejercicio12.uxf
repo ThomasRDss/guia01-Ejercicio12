@@ -1,0 +1,26 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>100</x><y>160</y><w>210</w><h>190</h></coordinates><panel_attributes>ImpresoraMonocromatica
+--
+-estaEncendida : boolean
+--
++imprimir(Documento) : void</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>410</x><y>40</y><w>210</w><h>190</h></coordinates><panel_attributes>Documento
+--
+-fecha : LocalDate
+-titulo : String
+-cuerpo : String
+--
+
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>180</x><y>40</y><w>250</w><h>140</h></coordinates><panel_attributes>lt=&lt;.</panel_attributes><additional_attributes>230;10;10;10;10;120</additional_attributes></element><element><id>UMLClass</id><coordinates><x>410</x><y>540</y><w>210</w><h>190</h></coordinates><panel_attributes>BandejaDeImpresora
+--
++cantidadDeHojas : int
+--
++recargarBandeja(int):void
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>410</x><y>280</y><w>210</w><h>190</h></coordinates><panel_attributes>CartuchoDeTinta
+--
++nivleDeTinta : int
+--
++ nivelSegunCantCaracteres(int) : int
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>210</x><y>120</y><w>230</w><h>200</h></coordinates><panel_attributes>lt=&lt;-
+m1=1
+-cartucho</panel_attributes><additional_attributes>200;170;160;170;160;10;10;10;10;40</additional_attributes></element><element><id>Relation</id><coordinates><x>300</x><y>160</y><w>130</w><h>420</h></coordinates><panel_attributes>lt=&lt;-
+m1=1
+-bandeja</panel_attributes><additional_attributes>110;390;40;390;40;10;10;10</additional_attributes></element></diagram>
